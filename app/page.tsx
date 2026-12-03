@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { ArrowUpRightIcon, TriangleIcon } from "lucide-react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ArrowUpRight01Icon, TriangleIcon } from "@hugeicons/core-free-icons";
 
 import { buttonVariants } from "@/components/ui/button";
 
@@ -48,7 +49,7 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <TriangleIcon data-icon="inline-start" />
+            <HugeiconsIcon icon={TriangleIcon} data-icon="inline-start" />
             Deploy Now
           </a>
           <a
@@ -58,7 +59,7 @@ export default function Home() {
             rel="noopener noreferrer"
           >
             Documentation
-            <ArrowUpRightIcon data-icon="inline-end" />
+            <HugeiconsIcon icon={ArrowUpRight01Icon} data-icon="inline-end" />
           </a>
         </div>
       </div>
